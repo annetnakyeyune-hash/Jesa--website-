@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jesa Farm Diary - Fresh Milk Every Morning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--code structure by Nakyeyune Annet, ideas from Meta AI-->
+    <header>
+        <div class="logo"> 
+            <img src="images/logo.png" alt="Jesa Farm Dairy Logo">
+            JESA <span>Farm Dairy</span>
+        </div>
+        <nav>
+            <a href="index.html"class="active">Home</a>
+            <a href="products.html">Products</a>
+            <a href="order.html">Order</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Fresh, Pure & Healthy Milk</h1>
+            <p>From Jesa Farm in Mpigi to your table every morning. No preservatives.100% natural.</p>
+            <a href="order.html"class="btn">Order Fresh Milk Now</a>
+            <img src="images/jesa-milk.jpg"alt="Glass of Jesa Fresh Milk on a farm table">
+        </section>
+        <section>
+            <h2>Why Choose Jesa?</h2>
+            <div class="cards">
+                <div class="card"><h3>Fresh Every Day</h3><p>Milked in the morning, delivered the same day.</p></div>
+                <div class="card"><h3>Affordable</h3><p>500ml from only UGX 3,500 for every family.</p></div>
+                <div class="card"><h3>Trusted</h3><p>Rich in calciumfor strong bones and teeth.</p></div>
+            </div>
+        </section>
+        <section>
+            <h2>Quick Question -FAQ</h2>
+            <button class="faq-btn" onclick="showAnswer('ans1')">Is Jesa Milk Fresh?</button>
+            <p id="ans1" class="hidden">Yes, we deliver fresh milk every morning from Jesa Farm. </p>
+            <button class="faq-btn" onclick="showAnswer('ans2')">Do you deliver to Mpigi?</button>
+            <p id="ans2" class="hidden">Yes, we deliver to Mpigi, Kampala and to the nearby shops and homes.</p>
+        </section>
+    </main>
+    <footer>
+        <p><i>Designed by Nakyeyune Annet |Reg No:2026-B071-11849| Jesa Farm Dairy - Freshness You Can Trust</i></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

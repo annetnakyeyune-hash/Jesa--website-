@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Jesa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="Jesa Farm Dairy Logo">
+            JESA <span>Farm Dairy</span>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="order.html">Order</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Contact Us</h1>
+        <p>Find us in Mpigi, Kampala and all supermarkets.</p>
+       
+        <form action="mailto:annet.nakyeyune%40stud.umu.ac.ug" method="post" enctype="text/plain">
+             <label>Your Name:</label>
+            <input type="text" name="name"required placeholder="Enter your name">
+
+            <label>Your Email:</label>
+            <input type="email" name="email"required placeholder="Enter your email">
+
+            <label>Message:</label>
+            <textarea name="message" rows="5" required placeholder="Type your message"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+        <p id="formMsg"></p>
+    </main>
+    <footer><p><i>Designed by Nakyeyune Annet |Reg No:2026-B071-11849</i></p></footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Jesa Milk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="Jesa Farm Dairy Logo">
+            JESA<span>Farm Dairy</span>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html" >Products</a>
+            <a href="order.html"class="active">Order</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Order Calculator</h1>
+        <p>Choose product and quantity, we calculate for you.</p>
+        <label>Choose Product:</label>
+        <select id="product">
+            <option value="3500">Fresh Milk 500ml - UGX 3,500</option>
+            <option value="6000">Fresh Milk 1Litre - UGX 6,000</option>
+            <option value="4500">yoghurt 500g - UGX 4,500</option>
+            <option value="2500">Bonga 330g - UGX 2,500</option>
+        </select>
+        <label>Quantity:</label>
+        <input type="number" id="quantity" value="1" min="1">
+        <button onclick="calculateTotal()" class="btn">Calculate Total</button>
+        <h2 id="result">Total: UGX 0</h2>
+        <p id="deliveryMsg"></p>
+    </main>
+    <footer><p><i>Designed by Nakyeyune Annet |Reg No:2026-B071-11849</i></p></footer>
+    <script src="script.js"></script>
+</body>
+</html>
